@@ -1,0 +1,94 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+p{ 
+
+    color:green;
+    font-size: 2rem;
+    font-weight: 450;
+    text-decoration: underline;
+
+
+}
+h1{
+
+    color: blueviolet;
+    font-size: 3rem;
+    font-weight: 600;
+    text-decoration: underline;
+
+}
+
+h2{
+    color: blue;
+    font-size: 2rem;
+    font-weight: 450;
+    text-decoration: wavy;
+
+}
+.titulo h2{
+    text-align: center;
+}
+
+h3{
+    color: aquamarine;
+    font-size: 2rem;
+    font-weight: 350;
+    text-decoration: none;
+
+
+}
+.menu li {
+    display:inline
+
+}
+
+.menu li a {
+    color: brown;
+}
+
+.ingredientes{
+    list-style-position: inside;
+}
+
+.burlogo {
+    text-align:center;
+    
+}
+
+.titulo{
+    text-align: center;
+    background-color: aqua;
+}
+
+header div img{
+    width: 350px;;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* fuente externa google */
+
+body {
+    font-family: "Edu VIC WA NT Hand", sans-serif; 
+   
+}
+* {
+    margin: 0;
+    padding: 0;
+}
